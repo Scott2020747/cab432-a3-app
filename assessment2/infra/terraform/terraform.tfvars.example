@@ -1,0 +1,23 @@
+region         = "ap-southeast-2"
+
+# Must be globally unique (lowercase/digits/hyphens only)
+s3_bucket_name = "cab432-a2-media-n11916095-20250922"
+
+# DDB tables (match your app and current TF state)
+ddb_table_name      = "videos_metadata"
+ddb_job_table_name  = "video_jobs"
+
+# Mandatory tags (CAB432 policy)
+qut_username = "n11916095@qut.edu.au"
+purpose      = "assessment 2"
+
+# Optional Route53
+create_route53_record = false
+zone_id               = ""
+subdomain             = "api.example.com"
+ec2_public_dns        = ""
+
+# Optional Cognito via TF (usually blocked)
+create_cognito                = false
+existing_user_pool_id         = ""
+existing_user_pool_client_id  = ""

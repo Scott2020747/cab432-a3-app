@@ -1,0 +1,29 @@
+{
+  "name": "cab432-a2-video-api",
+  "version": "2.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "node --watch server.js",
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "@aws-sdk/client-cognito-identity-provider": "^3.645.0",
+    "@aws-sdk/client-dynamodb": "^3.645.0",
+    "@aws-sdk/client-s3": "^3.645.0",
+    "@aws-sdk/client-secrets-manager": "^3.645.0",
+    "@aws-sdk/client-ssm": "^3.645.0",
+    "@aws-sdk/lib-dynamodb": "^3.645.0",
+    "@aws-sdk/s3-request-presigner": "^3.645.0",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "jwk-to-pem": "^2.0.5",
+    "jsonwebtoken": "^9.0.2",
+    "morgan": "^1.10.0",
+    "nanoevents": "^7.0.1",
+    "nanoid": "^5.0.7",
+    "node-cache": "^5.1.2",
+    "node-fetch": "^3.3.2",
+    "p-limit": "^5.0.0"
+  }
+}
